@@ -428,6 +428,7 @@ let mdao2 = 0;
 let levelProgress;
 let bonusProgress;
 let bonusesCleared;
+let awt = false;
 let gotCoin;
 let gotThisCoin = false;
 const bfdia5b = window.localStorage;
